@@ -82,6 +82,22 @@ button{
 button:hover{
     background:#ff6f33;
 }
+    button{
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.service-card{
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(255,77,0,0.5);
+}
 </style>
 </head>
 
@@ -111,21 +127,46 @@ button:hover{
 
 <h2 style="text-align:center;font-size:40px;color:#ff4d00;margin-bottom:50px;">
 Наши услуги
+    <section style="padding:80px 10%;background:#111;text-align:center;">
+
+<h2 style="font-size:40px;color:#ff4d00;margin-bottom:50px;">
+Почему выбирают 1st Legion
 </h2>
 
-<div style="display:flex;flex-wrap:wrap;gap:30px;justify-content:center;">
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:30px;">
 
-<div style="background:#2a2a2a;padding:30px;border-radius:15px;width:280px;text-align:center;">
+<div class="service-card" style="width:250px;background:#1f1f1f;padding:25px;border-radius:15px;">
+<h3>🏆 Опыт</h3>
+<p>Много лет организовываем активный отдых.</p>
+</div>
+
+<div class="service-card" style="width:250px;background:#1f1f1f;padding:25px;border-radius:15px;">
+<h3>🛡 Безопасность</h3>
+<p>Современное оборудование и опытные инструкторы.</p>
+</div>
+
+<div class="service-card" style="width:250px;background:#1f1f1f;padding:25px;border-radius:15px;">
+<h3>🎉 Яркие эмоции</h3>
+<p>Незабываемые впечатления для детей и взрослых.</p>
+</div>
+
+</div>
+
+</section>
+</h2>
+
+<div class="service-card" style="background:#2a2a2a;padding:30px;border-radius:15px;width:280px;text-align:center;">
+
+<div class="service-card" style="background:#2a2a2a;padding:30px;border-radius:15px;width:280px;text-align:center;">
 <h3>🎯 Лазертаг</h3>
 <p>Современные игровые сценарии для детей и взрослых.</p>
 </div>
-
-<div style="background:#2a2a2a;padding:30px;border-radius:15px;width:280px;text-align:center;">
+<div class="service-card" style="background:#2a2a2a;padding:30px;border-radius:15px;width:280px;text-align:center;">
 <h3>🔫 Пейнтбол</h3>
 <p>Захватывающие командные сражения.</p>
 </div>
 
-<div style="background:#2a2a2a;padding:30px;border-radius:15px;width:280px;text-align:center;">
+<div class="service-card" style="background:#2a2a2a;padding:30px;border-radius:15px;width:280px;text-align:center;">
 <h3>🏍 Квадроциклы</h3>
 <p>Активный отдых и поездки по интересным маршрутам.</p>
 </div>
