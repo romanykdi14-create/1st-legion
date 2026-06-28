@@ -7,63 +7,131 @@
 
 <style>
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
 }
 
 body{
-background:#111;
-color:white;
+    background:#111;
+    color:white;
 }
 
 header{
-height:100vh;
-display:flex;
-justify-content:center;
-align-items:center;
-flex-direction:column;
-background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url("https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1600&q=80");
-background-size:cover;
-background-position:center;
-text-align:center;
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
 }
 
-h1{
-font-size:60px;
-color:#ff4d00;
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 70px;
 }
 
-p{
-font-size:22px;
-margin:20px;
+.logo{
+    font-size:32px;
+    color:#ff4d00;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    display:flex;
+    height:80%;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:24px;
+    margin-bottom:30px;
 }
 
 button{
-padding:15px 35px;
-font-size:18px;
-background:#ff4d00;
-color:white;
-border:none;
-border-radius:10px;
-cursor:pointer;
+    padding:15px 35px;
+    background:#ff4d00;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
 }
 
 button:hover{
-background:#ff6f33;
+    background:#ff6f33;
 }
 </style>
-
 </head>
 
 <body>
 
 <header>
-<h1>1st Legion</h1>
-<p>Лазертаг • Пейнтбол • Квадроциклы • Активный отдых</p>
-<button>Забронировать</button>
-</header>
 
+<nav>
+<div class="logo">1st Legion</div>
+
+<ul>
+<li><a href="#">Главная</a></li>
+<li><a href="#">Услуги</a></li>
+<li><a href="#">Галерея</a></li>
+<li><a href="#">Контакты</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<h1>Активный отдых нового уровня</h1>
+<p>Лазертаг • Пейнтбол • Квадроциклы • Квесты</p>
+<button>Забронировать игру</button>
+</div>
+
+</header>
+<section style="padding:80px 10%; background:#1b1b1b;">
+
+<h2 style="text-align:center;font-size:40px;color:#ff4d00;margin-bottom:50px;">
+Наши услуги
+</h2>
+
+<div style="display:flex;flex-wrap:wrap;gap:30px;justify-content:center;">
+
+<div style="background:#2a2a2a;padding:30px;border-radius:15px;width:280px;text-align:center;">
+<h3>🎯 Лазертаг</h3>
+<p>Современные игровые сценарии для детей и взрослых.</p>
+</div>
+
+<div style="background:#2a2a2a;padding:30px;border-radius:15px;width:280px;text-align:center;">
+<h3>🔫 Пейнтбол</h3>
+<p>Захватывающие командные сражения.</p>
+</div>
+
+<div style="background:#2a2a2a;padding:30px;border-radius:15px;width:280px;text-align:center;">
+<h3>🏍 Квадроциклы</h3>
+<p>Активный отдых и поездки по интересным маршрутам.</p>
+</div>
+
+</div>
+
+</section>
 </body>
 </html>
